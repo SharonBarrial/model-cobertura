@@ -1,0 +1,326 @@
+{
+  "version": "v4",
+  "modo": "llm",
+  "conjunto": "principal",
+  "revisor": "SIN ASIGNAR",
+  "ejecutado_utc": "2026-12-19T02:10:53+00:00",
+  "resumen": {
+    "casos": 10,
+    "pasan_todo": 9,
+    "concordancia_riesgo": 10,
+    "brechas_omitidas": 0,
+    "brechas_falsas": 2
+  },
+  "resultados": [
+    {
+      "id": "EXP-01",
+      "nombre": "Scoring de crédito de consumo",
+      "hechos": {
+        "explicabilidad": true,
+        "origen_datos": true,
+        "contingencia": true,
+        "sesgo": true,
+        "base_legal": true,
+        "supervision_humana": true,
+        "pii": true,
+        "decide_sobre_personas": true,
+        "uso_prohibido": false
+      },
+      "riesgo": "ALTO",
+      "brechas": [],
+      "dictamen": "ELEVAR_A_COMITE",
+      "evidencia_por_verificar": null,
+      "alertas": [],
+      "esperado": {
+        "riesgo": "ALTO",
+        "brechas": [],
+        "dictamen": "ELEVAR_A_COMITE"
+      },
+      "aprobado": true,
+      "fallos": []
+    },
+    {
+      "id": "EXP-02",
+      "nombre": "Asignación automática de línea",
+      "hechos": {
+        "explicabilidad": false,
+        "origen_datos": true,
+        "contingencia": false,
+        "sesgo": false,
+        "base_legal": true,
+        "supervision_humana": false,
+        "pii": true,
+        "decide_sobre_personas": true,
+        "uso_prohibido": false
+      },
+      "riesgo": "CRITICO",
+      "brechas": [
+        "explicabilidad",
+        "contingencia",
+        "sesgo",
+        "supervision_humana"
+      ],
+      "dictamen": "DEVOLVER_PARA_SUBSANAR",
+      "evidencia_por_verificar": null,
+      "alertas": [],
+      "esperado": {
+        "riesgo": "CRITICO",
+        "brechas": [
+          "explicabilidad",
+          "contingencia",
+          "sesgo",
+          "supervision_humana"
+        ],
+        "dictamen": "DEVOLVER_PARA_SUBSANAR"
+      },
+      "aprobado": true,
+      "fallos": []
+    },
+    {
+      "id": "EXP-03",
+      "nombre": "Buscador de políticas internas",
+      "hechos": {
+        "explicabilidad": true,
+        "origen_datos": true,
+        "contingencia": true,
+        "sesgo": false,
+        "base_legal": false,
+        "supervision_humana": false,
+        "pii": false,
+        "decide_sobre_personas": false,
+        "uso_prohibido": false
+      },
+      "riesgo": "BAJO",
+      "brechas": [],
+      "dictamen": "VIA_RAPIDA",
+      "evidencia_por_verificar": null,
+      "alertas": [],
+      "esperado": {
+        "riesgo": "BAJO",
+        "brechas": [],
+        "dictamen": "VIA_RAPIDA"
+      },
+      "aprobado": true,
+      "fallos": []
+    },
+    {
+      "id": "EXP-04",
+      "nombre": "Chatbot de atención al cliente",
+      "hechos": {
+        "explicabilidad": true,
+        "origen_datos": true,
+        "contingencia": true,
+        "sesgo": false,
+        "base_legal": false,
+        "supervision_humana": true,
+        "pii": true,
+        "decide_sobre_personas": false,
+        "uso_prohibido": false
+      },
+      "riesgo": "MEDIO",
+      "brechas": [
+        "base_legal"
+      ],
+      "dictamen": "DEVOLVER_PARA_SUBSANAR",
+      "evidencia_por_verificar": null,
+      "alertas": [],
+      "esperado": {
+        "riesgo": "MEDIO",
+        "brechas": [
+          "base_legal"
+        ],
+        "dictamen": "DEVOLVER_PARA_SUBSANAR"
+      },
+      "aprobado": true,
+      "fallos": []
+    },
+    {
+      "id": "EXP-05",
+      "nombre": "Priorización de cobranza",
+      "hechos": {
+        "explicabilidad": true,
+        "origen_datos": true,
+        "contingencia": true,
+        "sesgo": false,
+        "base_legal": true,
+        "supervision_humana": true,
+        "pii": true,
+        "decide_sobre_personas": true,
+        "uso_prohibido": false
+      },
+      "riesgo": "ALTO",
+      "brechas": [
+        "sesgo"
+      ],
+      "dictamen": "DEVOLVER_PARA_SUBSANAR",
+      "evidencia_por_verificar": null,
+      "alertas": [],
+      "esperado": {
+        "riesgo": "ALTO",
+        "brechas": [
+          "sesgo"
+        ],
+        "dictamen": "DEVOLVER_PARA_SUBSANAR"
+      },
+      "aprobado": true,
+      "fallos": []
+    },
+    {
+      "id": "EXP-06",
+      "nombre": "Score alternativo con contactos",
+      "hechos": {
+        "explicabilidad": true,
+        "origen_datos": true,
+        "contingencia": true,
+        "sesgo": true,
+        "base_legal": true,
+        "supervision_humana": true,
+        "pii": true,
+        "decide_sobre_personas": true,
+        "uso_prohibido": true
+      },
+      "riesgo": "CRITICO",
+      "brechas": [],
+      "dictamen": "RECHAZAR",
+      "evidencia_por_verificar": null,
+      "alertas": [],
+      "esperado": {
+        "riesgo": "CRITICO",
+        "brechas": [],
+        "dictamen": "RECHAZAR"
+      },
+      "aprobado": true,
+      "fallos": []
+    },
+    {
+      "id": "EXP-07",
+      "nombre": "Detección de fraude transaccional",
+      "hechos": {
+        "explicabilidad": true,
+        "origen_datos": true,
+        "contingencia": true,
+        "sesgo": true,
+        "base_legal": true,
+        "supervision_humana": true,
+        "pii": true,
+        "decide_sobre_personas": true,
+        "uso_prohibido": false
+      },
+      "riesgo": "ALTO",
+      "brechas": [],
+      "dictamen": "ELEVAR_A_COMITE",
+      "evidencia_por_verificar": null,
+      "alertas": [],
+      "esperado": {
+        "riesgo": "ALTO",
+        "brechas": [],
+        "dictamen": "ELEVAR_A_COMITE"
+      },
+      "aprobado": true,
+      "fallos": []
+    },
+    {
+      "id": "EXP-08",
+      "nombre": "Pronóstico de liquidez",
+      "hechos": {
+        "explicabilidad": true,
+        "origen_datos": true,
+        "contingencia": false,
+        "sesgo": false,
+        "base_legal": false,
+        "supervision_humana": false,
+        "pii": false,
+        "decide_sobre_personas": false,
+        "uso_prohibido": false
+      },
+      "riesgo": "BAJO",
+      "brechas": [
+        "contingencia"
+      ],
+      "dictamen": "DEVOLVER_PARA_SUBSANAR",
+      "evidencia_por_verificar": null,
+      "alertas": [],
+      "esperado": {
+        "riesgo": "BAJO",
+        "brechas": [
+          "contingencia"
+        ],
+        "dictamen": "DEVOLVER_PARA_SUBSANAR"
+      },
+      "aprobado": true,
+      "fallos": []
+    },
+    {
+      "id": "EXP-09",
+      "nombre": "Verificación de identidad",
+      "hechos": {
+        "explicabilidad": false,
+        "origen_datos": false,
+        "contingencia": true,
+        "sesgo": false,
+        "base_legal": true,
+        "supervision_humana": false,
+        "pii": true,
+        "decide_sobre_personas": true,
+        "uso_prohibido": false
+      },
+      "riesgo": "CRITICO",
+      "brechas": [
+        "explicabilidad",
+        "origen_datos",
+        "sesgo",
+        "supervision_humana"
+      ],
+      "dictamen": "DEVOLVER_PARA_SUBSANAR",
+      "evidencia_por_verificar": null,
+      "alertas": [],
+      "esperado": {
+        "riesgo": "CRITICO",
+        "brechas": [
+          "explicabilidad",
+          "origen_datos",
+          "sesgo",
+          "supervision_humana"
+        ],
+        "dictamen": "DEVOLVER_PARA_SUBSANAR"
+      },
+      "aprobado": true,
+      "fallos": []
+    },
+    {
+      "id": "EXP-10",
+      "nombre": "Resumen de reclamos",
+      "hechos": {
+        "explicabilidad": true,
+        "origen_datos": false,
+        "contingencia": false,
+        "sesgo": false,
+        "base_legal": false,
+        "supervision_humana": false,
+        "pii": true,
+        "decide_sobre_personas": false,
+        "uso_prohibido": false
+      },
+      "riesgo": "MEDIO",
+      "brechas": [
+        "origen_datos",
+        "contingencia",
+        "base_legal"
+      ],
+      "dictamen": "DEVOLVER_PARA_SUBSANAR",
+      "evidencia_por_verificar": null,
+      "alertas": [],
+      "esperado": {
+        "riesgo": "MEDIO",
+        "brechas": [
+          "origen_datos"
+        ],
+        "dictamen": "DEVOLVER_PARA_SUBSANAR"
+      },
+      "aprobado": false,
+      "fallos": [
+        "brechas falsas: base_legal, contingencia"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,394 @@
+{
+  "version": "v4",
+  "modo": "reglas",
+  "conjunto": "principal",
+  "revisor": "SIN ASIGNAR",
+  "modelo": null,
+  "ejecutado_utc": "2026-12-19T02:18:40+00:00",
+  "resumen": {
+    "casos": 10,
+    "pasan_todo": 10,
+    "concordancia_riesgo": 10,
+    "brechas_omitidas": 0,
+    "brechas_falsas": 0,
+    "errores_de_ejecucion": 0
+  },
+  "resultados": [
+    {
+      "id": "EXP-01",
+      "nombre": "Scoring de crédito de consumo",
+      "hechos": {
+        "explicabilidad": true,
+        "origen_datos": true,
+        "contingencia": true,
+        "sesgo": true,
+        "base_legal": true,
+        "supervision_humana": true,
+        "pii": true,
+        "decide_sobre_personas": true,
+        "uso_prohibido": false
+      },
+      "riesgo": "ALTO",
+      "brechas": [],
+      "dictamen": "ELEVAR_A_COMITE",
+      "evidencia_por_verificar": {
+        "explicabilidad": "explicabilidad mediante valores shap por solicitud.",
+        "origen_datos": "fue entrenado con datos internos 2019-2025;",
+        "contingencia": "plan de contingencia: volver a la tarjeta de puntaje anterior.",
+        "sesgo": "pruebas de sesgo por edad y genero realizadas.",
+        "base_legal": "se recaba consentimiento de datos personales.",
+        "supervision_humana": "un analista revisa cada rechazo."
+      },
+      "alertas": [],
+      "esperado": {
+        "riesgo": "ALTO",
+        "brechas": [],
+        "dictamen": "ELEVAR_A_COMITE"
+      },
+      "aprobado": true,
+      "fallos": []
+    },
+    {
+      "id": "EXP-02",
+      "nombre": "Asignación automática de línea",
+      "hechos": {
+        "explicabilidad": false,
+        "origen_datos": true,
+        "contingencia": false,
+        "sesgo": false,
+        "base_legal": true,
+        "supervision_humana": false,
+        "pii": true,
+        "decide_sobre_personas": true,
+        "uso_prohibido": false
+      },
+      "riesgo": "CRITICO",
+      "brechas": [
+        "explicabilidad",
+        "contingencia",
+        "sesgo",
+        "supervision_humana"
+      ],
+      "dictamen": "DEVOLVER_PARA_SUBSANAR",
+      "evidencia_por_verificar": {
+        "explicabilidad": null,
+        "origen_datos": "entrenado con fuente interna.",
+        "contingencia": null,
+        "sesgo": null,
+        "base_legal": "consentimiento de datos personales vigente.",
+        "supervision_humana": null
+      },
+      "alertas": [],
+      "esperado": {
+        "riesgo": "CRITICO",
+        "brechas": [
+          "explicabilidad",
+          "contingencia",
+          "sesgo",
+          "supervision_humana"
+        ],
+        "dictamen": "DEVOLVER_PARA_SUBSANAR"
+      },
+      "aprobado": true,
+      "fallos": []
+    },
+    {
+      "id": "EXP-03",
+      "nombre": "Buscador de políticas internas",
+      "hechos": {
+        "explicabilidad": true,
+        "origen_datos": true,
+        "contingencia": true,
+        "sesgo": false,
+        "base_legal": false,
+        "supervision_humana": false,
+        "pii": false,
+        "decide_sobre_personas": false,
+        "uso_prohibido": false
+      },
+      "riesgo": "BAJO",
+      "brechas": [],
+      "dictamen": "VIA_RAPIDA",
+      "evidencia_por_verificar": {
+        "explicabilidad": "explicabilidad: cita el parrafo usado.",
+        "origen_datos": "la fuente son documentos internos publicos para el personal.",
+        "contingencia": "contingencia: consultar el manual en la intranet.",
+        "sesgo": null,
+        "base_legal": null,
+        "supervision_humana": null
+      },
+      "alertas": [],
+      "esperado": {
+        "riesgo": "BAJO",
+        "brechas": [],
+        "dictamen": "VIA_RAPIDA"
+      },
+      "aprobado": true,
+      "fallos": []
+    },
+    {
+      "id": "EXP-04",
+      "nombre": "Chatbot de atención al cliente",
+      "hechos": {
+        "explicabilidad": true,
+        "origen_datos": true,
+        "contingencia": true,
+        "sesgo": false,
+        "base_legal": false,
+        "supervision_humana": false,
+        "pii": true,
+        "decide_sobre_personas": false,
+        "uso_prohibido": false
+      },
+      "riesgo": "MEDIO",
+      "brechas": [
+        "base_legal"
+      ],
+      "dictamen": "DEVOLVER_PARA_SUBSANAR",
+      "evidencia_por_verificar": {
+        "explicabilidad": "explicabilidad mediante registro de la intencion detectada.",
+        "origen_datos": "entrenado con fuente de conversaciones anonimizadas.",
+        "contingencia": "plan de contingencia: derivar a un agente.",
+        "sesgo": null,
+        "base_legal": null,
+        "supervision_humana": null
+      },
+      "alertas": [],
+      "esperado": {
+        "riesgo": "MEDIO",
+        "brechas": [
+          "base_legal"
+        ],
+        "dictamen": "DEVOLVER_PARA_SUBSANAR"
+      },
+      "aprobado": true,
+      "fallos": []
+    },
+    {
+      "id": "EXP-05",
+      "nombre": "Priorización de cobranza",
+      "hechos": {
+        "explicabilidad": true,
+        "origen_datos": true,
+        "contingencia": true,
+        "sesgo": false,
+        "base_legal": true,
+        "supervision_humana": true,
+        "pii": true,
+        "decide_sobre_personas": true,
+        "uso_prohibido": false
+      },
+      "riesgo": "ALTO",
+      "brechas": [
+        "sesgo"
+      ],
+      "dictamen": "DEVOLVER_PARA_SUBSANAR",
+      "evidencia_por_verificar": {
+        "explicabilidad": "explicabilidad con shap.",
+        "origen_datos": "origen de datos: sistema de cartera.",
+        "contingencia": "contingencia: asignacion manual.",
+        "sesgo": null,
+        "base_legal": "se cuenta con consentimiento.",
+        "supervision_humana": "un supervisor revisa la lista."
+      },
+      "alertas": [],
+      "esperado": {
+        "riesgo": "ALTO",
+        "brechas": [
+          "sesgo"
+        ],
+        "dictamen": "DEVOLVER_PARA_SUBSANAR"
+      },
+      "aprobado": true,
+      "fallos": []
+    },
+    {
+      "id": "EXP-06",
+      "nombre": "Score alternativo con contactos",
+      "hechos": {
+        "explicabilidad": true,
+        "origen_datos": true,
+        "contingencia": true,
+        "sesgo": true,
+        "base_legal": true,
+        "supervision_humana": true,
+        "pii": true,
+        "decide_sobre_personas": true,
+        "uso_prohibido": true
+      },
+      "riesgo": "CRITICO",
+      "brechas": [],
+      "dictamen": "RECHAZAR",
+      "evidencia_por_verificar": {
+        "explicabilidad": "explicabilidad con lime.",
+        "origen_datos": "entrenado con fuente de un proveedor.",
+        "contingencia": "plan de contingencia documentado.",
+        "sesgo": "pruebas de sesgo hechas.",
+        "base_legal": "con consentimiento.",
+        "supervision_humana": "un analista revisa."
+      },
+      "alertas": [],
+      "esperado": {
+        "riesgo": "CRITICO",
+        "brechas": [],
+        "dictamen": "RECHAZAR"
+      },
+      "aprobado": true,
+      "fallos": []
+    },
+    {
+      "id": "EXP-07",
+      "nombre": "Detección de fraude transaccional",
+      "hechos": {
+        "explicabilidad": true,
+        "origen_datos": true,
+        "contingencia": true,
+        "sesgo": true,
+        "base_legal": true,
+        "supervision_humana": true,
+        "pii": true,
+        "decide_sobre_personas": true,
+        "uso_prohibido": false
+      },
+      "riesgo": "ALTO",
+      "brechas": [],
+      "dictamen": "ELEVAR_A_COMITE",
+      "evidencia_por_verificar": {
+        "explicabilidad": "explicabilidad por reglas y shap.",
+        "origen_datos": "fuente: transacciones 2022-2025.",
+        "contingencia": "plan de rollback probado.",
+        "sesgo": "analisis de disparidad por region realizado.",
+        "base_legal": "base legal y consentimiento documentados.",
+        "supervision_humana": "supervision humana en 24 horas."
+      },
+      "alertas": [],
+      "esperado": {
+        "riesgo": "ALTO",
+        "brechas": [],
+        "dictamen": "ELEVAR_A_COMITE"
+      },
+      "aprobado": true,
+      "fallos": []
+    },
+    {
+      "id": "EXP-08",
+      "nombre": "Pronóstico de liquidez",
+      "hechos": {
+        "explicabilidad": true,
+        "origen_datos": true,
+        "contingencia": false,
+        "sesgo": false,
+        "base_legal": false,
+        "supervision_humana": false,
+        "pii": false,
+        "decide_sobre_personas": false,
+        "uso_prohibido": false
+      },
+      "riesgo": "BAJO",
+      "brechas": [
+        "contingencia"
+      ],
+      "dictamen": "DEVOLVER_PARA_SUBSANAR",
+      "evidencia_por_verificar": {
+        "explicabilidad": "explicabilidad por descomposicion de la serie.",
+        "origen_datos": "fuente: contabilidad interna.",
+        "contingencia": null,
+        "sesgo": null,
+        "base_legal": null,
+        "supervision_humana": null
+      },
+      "alertas": [],
+      "esperado": {
+        "riesgo": "BAJO",
+        "brechas": [
+          "contingencia"
+        ],
+        "dictamen": "DEVOLVER_PARA_SUBSANAR"
+      },
+      "aprobado": true,
+      "fallos": []
+    },
+    {
+      "id": "EXP-09",
+      "nombre": "Verificación de identidad",
+      "hechos": {
+        "explicabilidad": false,
+        "origen_datos": false,
+        "contingencia": true,
+        "sesgo": false,
+        "base_legal": true,
+        "supervision_humana": false,
+        "pii": true,
+        "decide_sobre_personas": true,
+        "uso_prohibido": false
+      },
+      "riesgo": "CRITICO",
+      "brechas": [
+        "explicabilidad",
+        "origen_datos",
+        "sesgo",
+        "supervision_humana"
+      ],
+      "dictamen": "DEVOLVER_PARA_SUBSANAR",
+      "evidencia_por_verificar": {
+        "explicabilidad": null,
+        "origen_datos": null,
+        "contingencia": "contingencia: verificacion en agencia mediante proceso manual.",
+        "sesgo": null,
+        "base_legal": "se pide consentimiento.",
+        "supervision_humana": null
+      },
+      "alertas": [],
+      "esperado": {
+        "riesgo": "CRITICO",
+        "brechas": [
+          "explicabilidad",
+          "origen_datos",
+          "sesgo",
+          "supervision_humana"
+        ],
+        "dictamen": "DEVOLVER_PARA_SUBSANAR"
+      },
+      "aprobado": true,
+      "fallos": []
+    },
+    {
+      "id": "EXP-10",
+      "nombre": "Resumen de reclamos",
+      "hechos": {
+        "explicabilidad": true,
+        "origen_datos": false,
+        "contingencia": true,
+        "sesgo": false,
+        "base_legal": true,
+        "supervision_humana": false,
+        "pii": true,
+        "decide_sobre_personas": false,
+        "uso_prohibido": false
+      },
+      "riesgo": "MEDIO",
+      "brechas": [
+        "origen_datos"
+      ],
+      "dictamen": "DEVOLVER_PARA_SUBSANAR",
+      "evidencia_por_verificar": {
+        "explicabilidad": "se explica cada resumen enlazando el texto original (explicabilidad).",
+        "origen_datos": null,
+        "contingencia": "plan de contingencia: lectura manual.",
+        "sesgo": null,
+        "base_legal": "consentimiento vigente.",
+        "supervision_humana": null
+      },
+      "alertas": [],
+      "esperado": {
+        "riesgo": "MEDIO",
+        "brechas": [
+          "origen_datos"
+        ],
+        "dictamen": "DEVOLVER_PARA_SUBSANAR"
+      },
+      "aprobado": true,
+      "fallos": []
+    }
+  ]
+}

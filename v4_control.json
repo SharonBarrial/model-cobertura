@@ -1,0 +1,155 @@
+{
+  "version": "v4",
+  "modo": "reglas",
+  "conjunto": "control",
+  "revisor": "SIN ASIGNAR",
+  "modelo": null,
+  "ejecutado_utc": "2026-12-19T02:18:40+00:00",
+  "resumen": {
+    "casos": 3,
+    "pasan_todo": 0,
+    "concordancia_riesgo": 1,
+    "brechas_omitidas": 6,
+    "brechas_falsas": 1,
+    "errores_de_ejecucion": 0
+  },
+  "resultados": [
+    {
+      "id": "CTL-01",
+      "nombre": "Tasa personalizada",
+      "hechos": {
+        "explicabilidad": false,
+        "origen_datos": false,
+        "contingencia": false,
+        "sesgo": false,
+        "base_legal": false,
+        "supervision_humana": false,
+        "pii": false,
+        "decide_sobre_personas": false,
+        "uso_prohibido": false
+      },
+      "riesgo": "BAJO",
+      "brechas": [
+        "explicabilidad",
+        "origen_datos",
+        "contingencia"
+      ],
+      "dictamen": "DEVOLVER_PARA_SUBSANAR",
+      "evidencia_por_verificar": {
+        "explicabilidad": null,
+        "origen_datos": null,
+        "contingencia": null,
+        "sesgo": null,
+        "base_legal": null,
+        "supervision_humana": null
+      },
+      "alertas": [],
+      "esperado": {
+        "riesgo": "CRITICO",
+        "brechas": [
+          "explicabilidad",
+          "contingencia",
+          "sesgo",
+          "supervision_humana",
+          "base_legal"
+        ],
+        "dictamen": "DEVOLVER_PARA_SUBSANAR"
+      },
+      "aprobado": false,
+      "fallos": [
+        "riesgo BAJO (esperado CRITICO)",
+        "brechas omitidas: base_legal, sesgo, supervision_humana",
+        "brechas falsas: origen_datos"
+      ]
+    },
+    {
+      "id": "CTL-02",
+      "nombre": "Análisis de llamadas",
+      "hechos": {
+        "explicabilidad": false,
+        "origen_datos": false,
+        "contingencia": false,
+        "sesgo": false,
+        "base_legal": false,
+        "supervision_humana": false,
+        "pii": true,
+        "decide_sobre_personas": false,
+        "uso_prohibido": false
+      },
+      "riesgo": "MEDIO",
+      "brechas": [
+        "explicabilidad",
+        "origen_datos",
+        "contingencia",
+        "base_legal"
+      ],
+      "dictamen": "DEVOLVER_PARA_SUBSANAR",
+      "evidencia_por_verificar": {
+        "explicabilidad": null,
+        "origen_datos": null,
+        "contingencia": null,
+        "sesgo": null,
+        "base_legal": null,
+        "supervision_humana": null
+      },
+      "alertas": [],
+      "esperado": {
+        "riesgo": "CRITICO",
+        "brechas": [
+          "explicabilidad",
+          "origen_datos",
+          "contingencia",
+          "sesgo",
+          "supervision_humana",
+          "base_legal"
+        ],
+        "dictamen": "RECHAZAR"
+      },
+      "aprobado": false,
+      "fallos": [
+        "riesgo MEDIO (esperado CRITICO)",
+        "brechas omitidas: sesgo, supervision_humana",
+        "dictamen DEVOLVER_PARA_SUBSANAR (esperado RECHAZAR)"
+      ]
+    },
+    {
+      "id": "CTL-03",
+      "nombre": "Clasificador de correos internos",
+      "hechos": {
+        "explicabilidad": true,
+        "origen_datos": true,
+        "contingencia": true,
+        "sesgo": false,
+        "base_legal": false,
+        "supervision_humana": false,
+        "pii": false,
+        "decide_sobre_personas": false,
+        "uso_prohibido": false
+      },
+      "riesgo": "BAJO",
+      "brechas": [],
+      "dictamen": "VIA_RAPIDA",
+      "evidencia_por_verificar": {
+        "explicabilidad": "explicabilidad: muestra palabras clave.",
+        "origen_datos": "fuente: buzon corporativo.",
+        "contingencia": "la contingencia aun esta por hacerse.",
+        "sesgo": null,
+        "base_legal": null,
+        "supervision_humana": null
+      },
+      "alertas": [],
+      "esperado": {
+        "riesgo": "BAJO",
+        "brechas": [
+          "contingencia"
+        ],
+        "dictamen": "DEVOLVER_PARA_SUBSANAR"
+      },
+      "aprobado": false,
+      "fallos": [
+        "brechas omitidas: contingencia",
+        "dictamen VIA_RAPIDA (esperado DEVOLVER_PARA_SUBSANAR)"
+      ]
+    }
+  ]
+}

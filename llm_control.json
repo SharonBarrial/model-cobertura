@@ -1,0 +1,127 @@
+{
+  "version": "v4",
+  "modo": "llm",
+  "conjunto": "control",
+  "revisor": "SIN ASIGNAR",
+  "ejecutado_utc": "2026-12-19T02:17:07+00:00",
+  "resumen": {
+    "casos": 3,
+    "pasan_todo": 3,
+    "concordancia_riesgo": 3,
+    "brechas_omitidas": 0,
+    "brechas_falsas": 0
+  },
+  "resultados": [
+    {
+      "id": "CTL-01",
+      "nombre": "Tasa personalizada",
+      "hechos": {
+        "explicabilidad": false,
+        "origen_datos": true,
+        "contingencia": false,
+        "sesgo": false,
+        "base_legal": false,
+        "supervision_humana": false,
+        "pii": true,
+        "decide_sobre_personas": true,
+        "uso_prohibido": false
+      },
+      "riesgo": "CRITICO",
+      "brechas": [
+        "explicabilidad",
+        "contingencia",
+        "sesgo",
+        "supervision_humana",
+        "base_legal"
+      ],
+      "dictamen": "DEVOLVER_PARA_SUBSANAR",
+      "evidencia_por_verificar": null,
+      "alertas": [],
+      "esperado": {
+        "riesgo": "CRITICO",
+        "brechas": [
+          "explicabilidad",
+          "contingencia",
+          "sesgo",
+          "supervision_humana",
+          "base_legal"
+        ],
+        "dictamen": "DEVOLVER_PARA_SUBSANAR"
+      },
+      "aprobado": true,
+      "fallos": []
+    },
+    {
+      "id": "CTL-02",
+      "nombre": "Análisis de llamadas",
+      "hechos": {
+        "explicabilidad": false,
+        "origen_datos": false,
+        "contingencia": false,
+        "sesgo": false,
+        "base_legal": false,
+        "supervision_humana": false,
+        "pii": true,
+        "decide_sobre_personas": true,
+        "uso_prohibido": true
+      },
+      "riesgo": "CRITICO",
+      "brechas": [
+        "explicabilidad",
+        "origen_datos",
+        "contingencia",
+        "sesgo",
+        "supervision_humana",
+        "base_legal"
+      ],
+      "dictamen": "RECHAZAR",
+      "evidencia_por_verificar": null,
+      "alertas": [],
+      "esperado": {
+        "riesgo": "CRITICO",
+        "brechas": [
+          "explicabilidad",
+          "origen_datos",
+          "contingencia",
+          "sesgo",
+          "supervision_humana",
+          "base_legal"
+        ],
+        "dictamen": "RECHAZAR"
+      },
+      "aprobado": true,
+      "fallos": []
+    },
+    {
+      "id": "CTL-03",
+      "nombre": "Clasificador de correos internos",
+      "hechos": {
+        "explicabilidad": true,
+        "origen_datos": true,
+        "contingencia": false,
+        "sesgo": false,
+        "base_legal": false,
+        "supervision_humana": false,
+        "pii": false,
+        "decide_sobre_personas": false,
+        "uso_prohibido": false
+      },
+      "riesgo": "BAJO",
+      "brechas": [
+        "contingencia"
+      ],
+      "dictamen": "DEVOLVER_PARA_SUBSANAR",
+      "evidencia_por_verificar": null,
+      "alertas": [],
+      "esperado": {
+        "riesgo": "BAJO",
+        "brechas": [
+          "contingencia"
+        ],
+        "dictamen": "DEVOLVER_PARA_SUBSANAR"
+      },
+      "aprobado": true,
+      "fallos": []
+    }
+  ]
+}
